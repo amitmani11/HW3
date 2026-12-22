@@ -22,6 +22,7 @@ public abstract class GameObject {
 	}
 
 	public abstract void update();
+	
 
 	public void render() {
 		ImageComponent imageComponent = getComponent(ImageComponent.class);
