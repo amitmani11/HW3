@@ -33,7 +33,8 @@ public class Polynomial {
 	 * The degree of the zero polynomial is 0.
 	 */
 	public int getDegree() {
-    	return this.degree;}
+    	return this.degree;
+	}
 
 	private int findDegree() {
     	int i = this.coefficients.length - 1;
